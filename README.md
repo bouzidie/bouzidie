@@ -15,7 +15,7 @@ J'aime concevoir et expérimenter des solutions concrètes qui combinent cybers�
 - 🛡️ **SOC & Blue Team :** Surveillance, détection des menaces, analyse des alertes et réponse aux incidents.
 - 🔎 **Threat Intelligence :** Analyse des IOC, enrichissement des menaces, MITRE ATT&CK et analyse de malwares.
 - ⚙️ **SOAR & Automatisation :** Conception de workflows de sécurité et automatisation du traitement des incidents.
-- ⚔️ Red Team & Pentest : Tests d'intrusion Web, audit Active Directory, identification et exploitation des vulnérabilités, OWASP Top 10.
+- ⚔️**Red Team & Pentest :** Tests d'intrusion Web, audit Active Directory, identification et exploitation des vulnérabilités, OWASP Top 10.
 - 🤖 **IA appliquée à la cybersécurité :** Agents intelligents, LLM, RAG et automatisation de l'analyse des menaces.
 - ☁️ **Cloud & DevSecOps :** Sécurisation des infrastructures Cloud, CI/CD, conteneurisation et Kubernetes.
 - 📋 **Gouvernance SSI :** ISO 27001, gestion des risques et audit de sécurité.
