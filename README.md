@@ -30,7 +30,7 @@ AWS IAM EC2 S3 VPC RDS ECR ECS Fargate CloudWatch AWS Inspector GuardDuty WAF Te
 🔴 **Sécurité offensive & Pentest**
 Web Penetration Testing Active Directory Security Assessment OWASP Top 10 Burp Suite Metasploit
 
-🤖** IA & Programmation**
+🤖 **IA & Programmation**
 Python Shell/Bash FastAPI CrewAI Ollama RAG scikit-learn XGBoost
 
 🛡️ **SOC, Threat Intelligence & SOAR**
