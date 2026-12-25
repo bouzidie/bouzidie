@@ -21,22 +21,22 @@ J'aime concevoir et expérimenter des solutions concrètes qui combinent cybers�
 - 📋 **Gouvernance SSI :** ISO 27001, gestion des risques et audit de sécurité.
 
 ## 🧰 Technologies & Outils
-⚔️ DevSecOps & CI/CD
+⚔️ **DevSecOps & CI/CD**
 Jenkins GitHub Actions GitLab CI GitOps ArgoCD Docker Kubernetes Helm HPA NetworkPolicies Ingress & TLS SonarQube Gitleaks Semgrep SAST DAST IaC
 
-☁️ Sécurité Cloud
+☁️ **Sécurité Cloud**
 AWS IAM EC2 S3 VPC RDS ECR ECS Fargate CloudWatch AWS Inspector GuardDuty WAF Terraform Ansible Checkov HashiCorp Vault
 
-🔴 Sécurité offensive & Pentest
+🔴 **Sécurité offensive & Pentest**
 Web Penetration Testing Active Directory Security Assessment OWASP Top 10 Burp Suite Metasploit
 
-🤖 IA & Programmation
+🤖** IA & Programmation**
 Python Shell/Bash FastAPI CrewAI Ollama RAG scikit-learn XGBoost
 
-🛡️ SOC, Threat Intelligence & SOAR
+🛡️ **SOC, Threat Intelligence & SOAR**
 Incident Response Threat Hunting MITRE ATT&CK IOC Analysis & Enrichment YARA VirusTotal AbuseIPDB Shuffle TheHive Cortex
 
-🖥️ Systèmes & Réseaux
+🖥️ **Systèmes & Réseaux**
 Linux (Red Hat) Windows Server Active Directory TCP/IP LAN/WAN VLAN Routing OSPF VPN/MPLS VRF ACL NAT Firewalls IPS AAA/RADIUS GNS3
 
 ## 🏅 Certifications
